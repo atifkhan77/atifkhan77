@@ -4,7 +4,7 @@
 </p>
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/muhammad-atifkhan" target="_blank">
+  <a href="https://www.linkedin.com/in/atifkhan77" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://medium.com/@atifkhan77" target="_blank">
@@ -19,15 +19,15 @@
 
 ### Featured Project: ProofLoop
 **Enterprise API Intelligence & Release Gating Platform**
-* Designing a containerized, multi-tenant platform to bridge requirement traceability, API assertion pipelines, and automated release gates.
-* Currently upgrading the architecture with **FastAPI**, **PostgreSQL 16**, **Docker Compose**, and **GitHub Actions CI/CD**.
+- Designing a containerized, multi-tenant platform to bridge requirement traceability, API assertion pipelines, and automated release gates.
+- Currently upgrading the architecture with **FastAPI**, **PostgreSQL 16**, **Docker Compose**, and **GitHub Actions CI/CD**.
 
 ---
 
 ### Current Focus
-* **Architecture & Backend:** Building production-grade Python services with FastAPI, Pydantic v2, PostgreSQL, and versioned migrations (Alembic).
-* **Deployment & Reliability:** Multi-stage Docker builds, healthchecks, org-level RBAC, webhook retries, and automated CI pipelines.
-* **Automation & QA Engineering:** Playwright UI/API suites, release gating, and end-to-end validation workflows.
+- **Architecture & Backend:** Building production-grade Python services with FastAPI, Pydantic v2, PostgreSQL, and versioned migrations (Alembic).
+- **Deployment & Reliability:** Multi-stage Docker builds, healthchecks, org-level RBAC, webhook retries, and automated CI pipelines.
+- **Automation & QA Engineering:** Playwright UI/API suites, release gating, and end-to-end validation workflows.
 
 ---
 
@@ -46,7 +46,7 @@
 ---
 
 ### GitHub Activity
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=atifkhan77&theme=dark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=atifkhan77&theme=dark&hide_border=true&layout=compact" alt="Top Languages" height="165" />
-</p>
+
+![Muhammad Atif's GitHub Stats](https://github-readme-stats.vercel.app/api?username=atifkhan77&show_icons=true&theme=dark&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=atifkhan77&layout=compact&theme=dark&hide_border=true)
