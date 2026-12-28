@@ -43,10 +43,4 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" width="36" height="36" />
 </p>
 
----
 
-### GitHub Activity
-
-![Muhammad Atif's GitHub Stats](https://github-readme-stats.vercel.app/api?username=atifkhan77&show_icons=true&theme=dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=atifkhan77&layout=compact&theme=dark&hide_border=true)
